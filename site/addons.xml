@@ -1,0 +1,283 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addons><addon id="plugin.video.magentatv_at_t" name="Magenta TV ATᵀ" version="2026.11.27.4" provider-name="Tom, Publish3r, sunsettrack4">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0" />
+    <import addon="inputstream.adaptive" />
+    <import addon="script.module.inputstreamhelper" version="0.8.6" />
+    <import addon="script.module.pycryptodome" version="3.4.3" />
+    <import addon="script.module.urllib3" version="2.2.3" />
+    <import addon="script.module.pysocks" version="1.7.0+matrix.1" />
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Experimental Magenta TV Austria live playback</summary>
+    <summary lang="de_DE">Experimentelle Magenta TV Österreich Live-Wiedergabe</summary>
+    <description lang="en_GB">Unofficial and experimental. Sign-in, ORF 1 live playback, the programme guide, channel switching and basic seeking were verified in isolated Kodi testing. Shutdown can still stall intermittently. Credits: based on simpliTVᵀ by Tom and the simpliTV add-on by Publish3r and sunsettrack4. The Magenta channel-list and licence-request approach follows Ultimate Backend (script.service.ultimate) by Nirvana, https://github.com/nirvana-7777/script.service.ultimate. Ultimate Backend's authors do not endorse this add-on.</description>
+    <description lang="de_DE">Inoffiziell und experimentell. Anmeldung, ORF 1 Live-Wiedergabe, TV-Guide, Senderwechsel und einfaches Spulen wurden in einer isolierten Kodi-Umgebung geprüft. Das Beenden kann weiterhin gelegentlich hängen bleiben. Basierend auf simpliTVᵀ von Tom und dem simpliTV-Add-on von Publish3r und sunsettrack4. Der Ansatz für Magenta-Senderliste und Lizenzanfrage folgt Ultimate Backend (script.service.ultimate) von Nirvana, https://github.com/nirvana-7777/script.service.ultimate. Dessen Autoren unterstützen dieses Add-on nicht.</description>
+    <disclaimer lang="en_GB">Unofficial add-on; not affiliated with Magenta TV.</disclaimer>
+    <disclaimer lang="de_DE">Inoffizielles Add-on; keine Verbindung zu Magenta TV.</disclaimer>
+    <license>GPL-3.0-or-later</license>
+    <platform>all</platform>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.png</fanart>
+    </assets>
+    <news>2026.11.27.4: Include the full GPLv3 license text. HTTPS and SOCKS proxies are supported with certificate verification and no direct fallback.</news>
+  </extension>
+</addon><addon id="plugin.video.magentatv_at_t" name="Magenta TV ATᵀ" version="2026.11.27.5" provider-name="Tom, Publish3r, sunsettrack4">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0" />
+    <import addon="inputstream.adaptive" />
+    <import addon="script.module.inputstreamhelper" version="0.8.6" />
+    <import addon="script.module.pycryptodome" version="3.4.3" />
+    <import addon="script.module.urllib3" version="2.2.3" />
+    <import addon="script.module.pysocks" version="1.7.0+matrix.1" />
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Experimental Magenta TV Austria live playback</summary>
+    <summary lang="de_DE">Experimentelle Magenta TV Österreich Live-Wiedergabe</summary>
+    <description lang="en_GB">Unofficial and experimental. Sign-in, ORF 1 live playback, the programme guide, channel switching and basic seeking were verified in isolated Kodi testing. Shutdown can still stall intermittently. Credits: based on simpliTVᵀ by Tom and the simpliTV add-on by Publish3r and sunsettrack4. The Magenta channel-list and licence-request approach follows Ultimate Backend (script.service.ultimate) by Nirvana, https://github.com/nirvana-7777/script.service.ultimate. Ultimate Backend's authors do not endorse this add-on.</description>
+    <description lang="de_DE">Inoffiziell und experimentell. Anmeldung, ORF 1 Live-Wiedergabe, TV-Guide, Senderwechsel und einfaches Spulen wurden in einer isolierten Kodi-Umgebung geprüft. Das Beenden kann weiterhin gelegentlich hängen bleiben. Basierend auf simpliTVᵀ von Tom und dem simpliTV-Add-on von Publish3r und sunsettrack4. Der Ansatz für Magenta-Senderliste und Lizenzanfrage folgt Ultimate Backend (script.service.ultimate) von Nirvana, https://github.com/nirvana-7777/script.service.ultimate. Dessen Autoren unterstützen dieses Add-on nicht.</description>
+    <disclaimer lang="en_GB">Unofficial add-on; not affiliated with Magenta TV.</disclaimer>
+    <disclaimer lang="de_DE">Inoffizielles Add-on; keine Verbindung zu Magenta TV.</disclaimer>
+    <license>GPL-3.0-or-later</license>
+    <platform>all</platform>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.png</fanart>
+    </assets>
+    <news>2026.11.27.5: Improve guide responsiveness and Replay, cache availability and channel logos, and use observed live-buffer durations for start-over.</news>
+  </extension>
+</addon><addon id="plugin.video.simplitv_t" name="simpliTVᵀ" version="2026.11.22" provider-name="Tom, Publish3r, sunsettrack4">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0" />
+    <import addon="script.module.requests" />
+    <import addon="inputstream.adaptive" />
+    <import addon="script.module.tzlocal" />
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">simpliTVᵀ – live TV with programme guide</summary>
+    <summary lang="de_DE">simpliTVᵀ – Live-TV mit Programmführer</summary>
+    <description lang="en_GB">Streaming war noch nie so lässig. Live TV for simpliTV with a full programme guide, Catch-up and estimated rewind. Based on the simpliTV add-on by Publish3r and sunsettrack4.</description>
+    <description lang="de_DE">Streaming war noch nie so lässig. Live-TV für simpliTV mit vollständigem Programmführer, Catch-up und geschätztem Zurückspulen. Basiert auf dem simpliTV-Add-on von Publish3r und sunsettrack4.</description>
+    <disclaimer lang="en_GB">Unofficial add-on; not affiliated with the simpliTV service provider.</disclaimer>
+    <disclaimer lang="de_DE">Inoffizielles Add-on; keine Verbindung zum Anbieter von simpliTV.</disclaimer>
+    <license>GPL-3.0-or-later</license>
+    <language>en</language>
+    <platform>all</platform>
+    <assets>
+        <icon>icon.png</icon>
+        <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon><addon id="plugin.video.simplitv_t" name="simpliTVᵀ" version="2026.11.23.3" provider-name="Tom, Publish3r, sunsettrack4">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0" />
+    <import addon="script.module.requests" />
+    <import addon="inputstream.adaptive" />
+    <import addon="script.module.tzlocal" />
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">simpliTVᵀ – live TV with programme guide</summary>
+    <summary lang="de_DE">simpliTVᵀ – Live-TV mit Programmführer</summary>
+    <description lang="en_GB">Streaming war noch nie so lässig. Live TV for simpliTV with a full programme guide, Catch-up and estimated rewind. Based on the simpliTV add-on by Publish3r and sunsettrack4.</description>
+    <description lang="de_DE">Streaming war noch nie so lässig. Live-TV für simpliTV mit vollständigem Programmführer, Catch-up und geschätztem Zurückspulen. Basiert auf dem simpliTV-Add-on von Publish3r und sunsettrack4.</description>
+    <disclaimer lang="en_GB">Unofficial add-on; not affiliated with the simpliTV service provider.</disclaimer>
+    <disclaimer lang="de_DE">Inoffizielles Add-on; keine Verbindung zum Anbieter von simpliTV.</disclaimer>
+    <license>GPL-3.0-or-later</license>
+    <language>en</language>
+    <platform>all</platform>
+    <assets>
+        <icon>icon.png</icon>
+        <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon><addon id="plugin.video.simplitv_t" name="simpliTVᵀ" version="2026.11.27" provider-name="Tom, Publish3r, sunsettrack4">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0" />
+    <import addon="script.module.requests" />
+    <import addon="script.module.inputstreamhelper" />
+    <import addon="inputstream.adaptive" />
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py" start="startup" />
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">simpliTVᵀ – live TV with programme guide</summary>
+    <summary lang="de_DE">simpliTVᵀ – Live-TV mit Programmführer</summary>
+    <description lang="en_GB">Streaming war noch nie so lässig. Live TV for simpliTV with a full programme guide, Catch-up and estimated rewind. Based on the simpliTV add-on by Publish3r and sunsettrack4.</description>
+    <description lang="de_DE">Streaming war noch nie so lässig. Live-TV für simpliTV mit vollständigem Programmführer, Catch-up und geschätztem Zurückspulen. Basiert auf dem simpliTV-Add-on von Publish3r und sunsettrack4.</description>
+    <disclaimer lang="en_GB">Unofficial add-on; not affiliated with the simpliTV service provider.</disclaimer>
+    <disclaimer lang="de_DE">Inoffizielles Add-on; keine Verbindung zum Anbieter von simpliTV.</disclaimer>
+    <license>GPL-3.0-or-later</license>
+    <language>en</language>
+    <platform>all</platform>
+    <assets>
+        <icon>icon.png</icon>
+        <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon><addon id="repository.tom-lei" name="kodi-repo-t" version="2026.11.27.2" provider-name="tom-lei">
+  <requires>
+    <import addon="xbmc.addon" version="12.0.0" />
+  </requires>
+  <extension point="xbmc.addon.repository" name="kodi-repo-t">
+    <dir>
+      <info compressed="false">https://tom-lei.github.io/kodi-repo/addons.xml</info>
+      <checksum verify="sha256">https://tom-lei.github.io/kodi-repo/addons.xml.sha256</checksum>
+      <datadir zip="true">https://tom-lei.github.io/kodi-repo/</datadir>
+      <hashes>sha256</hashes>
+    </dir>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Kodi add-on repository</summary>
+    <description lang="en_GB">A repository for separately released Kodi add-ons.</description>
+    <platform>all</platform>
+    <license>GPL-3.0-or-later</license>
+    <source>https://github.com/tom-lei/kodi-repo</source>
+    <website>https://tom-lei.github.io/kodi-repo/</website>
+    <email />
+    <news>Rename the repository to kodi-repo-t and simplify its download page.</news>
+  </extension>
+</addon><addon id="service.ddnsproxy_t" name="DDNS Proxyᵀ" version="2026.11.27.1" provider-name="tom-lei">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1" />
+  </requires>
+  <extension point="xbmc.service" library="service.py" />
+  <extension point="xbmc.python.script" library="default.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Authenticated web proxy with dynamic DNS, run by Kodi</summary>
+    <description lang="en_GB">DDNS Proxyᵀ turns your Kodi device into a small, password-protected forward proxy (HTTP/HTTPS, optional SOCKS5 and TLS) that is reachable from the internet through a dynamic DNS hostname. It downloads and verifies the 3proxy engine, keeps your DDNS records (No-IP, DuckDNS, Dynu, deSEC, Cloudflare, FreeDNS, any dyndns2 service) up to date, can open the port on your router (UPnP/NAT-PMP/PCP) and offers diagnostics including an external port check. Only public internet destinations are reachable through the proxy; your home network stays protected.</description>
+    <disclaimer lang="en_GB">You are responsible for securing the proxy. Use a strong password and prefer the TLS listener.</disclaimer>
+    <platform>all</platform>
+    <license>MIT</license>
+    <source>https://github.com/tom-lei/service.ddnsproxy_t</source>
+    <news>v2026.11.27.1 - client setup and internet checks use router-assigned external ports; bandwidth statistics accessible under Tools; clarified external-service disclosure and unsupported Kodi HTTPS proxy type
+v2026.11.27 - home address from the router (NAT-PMP/UPnP); DDNS never publishes Kodi's network proxy address; LibreELEC PCRE2 support; automatic device/router/internet diagnostics; optional shared TCP port; per-client bandwidth statistics; HTTPS certificate guidance and public certificate export
+v2026.11.26 - initial version</news>
+    <assets>
+      <icon>resources/icon.png</icon>
+      <fanart>resources/fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon><addon id="service.ddnsproxy_t" name="DDNS Proxyᵀ" version="2026.11.28" provider-name="tom-lei">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1" />
+  </requires>
+  <extension point="xbmc.service" library="service.py" />
+  <extension point="xbmc.python.script" library="default.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Authenticated web proxy with dynamic DNS, run by Kodi</summary>
+    <description lang="en_GB">DDNS Proxyᵀ turns your Kodi device into a small, password-protected forward proxy (HTTP/HTTPS, optional SOCKS5 and TLS) that is reachable from the internet through a dynamic DNS hostname. It downloads and verifies the 3proxy engine, keeps your DDNS records (No-IP, DuckDNS, Dynu, deSEC, Cloudflare, FreeDNS, any dyndns2 service) up to date, can open the port on your router (UPnP/NAT-PMP/PCP) and offers diagnostics including an external port check. Only public internet destinations are reachable through the proxy; your home network stays protected.</description>
+    <disclaimer lang="en_GB">You are responsible for securing the proxy. Use a strong password and prefer the TLS listener.</disclaimer>
+    <platform>all</platform>
+    <license>MIT</license>
+    <source>https://github.com/tom-lei/service.ddnsproxy_t</source>
+    <news>v2026.11.28 - clearer Diagnostics summary, consistent internet-check consent and smoother settings navigation; DDNS host 2 appears when host 1 is enabled
+v2026.11.27.2 - proxy password entered unmasked in settings and shown in Diagnostics
+v2026.11.27.1 - client setup and internet checks use router-assigned external ports; bandwidth statistics accessible under Tools; clarified external-service disclosure and unsupported Kodi HTTPS proxy type
+v2026.11.27 - home address from the router (NAT-PMP/UPnP); DDNS never publishes Kodi's network proxy address; LibreELEC PCRE2 support; automatic device/router/internet diagnostics; optional shared TCP port; per-client bandwidth statistics; HTTPS certificate guidance and public certificate export
+v2026.11.26 - initial version</news>
+    <assets>
+      <icon>resources/icon.png</icon>
+      <fanart>resources/fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon><addon id="service.ddnsproxy_t" name="DDNS Proxyᵀ" version="2026.11.28.1" provider-name="tom-lei">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1" />
+  </requires>
+  <extension point="xbmc.service" library="service.py" />
+  <extension point="xbmc.python.script" library="default.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Authenticated web proxy with dynamic DNS, run by Kodi</summary>
+    <description lang="en_GB">DDNS Proxyᵀ turns your Kodi device into a small, password-protected forward proxy (HTTP/HTTPS, optional SOCKS5 and TLS) that is reachable from the internet through a dynamic DNS hostname. It downloads and verifies the 3proxy engine, keeps your DDNS records (No-IP, DuckDNS, Dynu, deSEC, Cloudflare, FreeDNS, any dyndns2 service) up to date, can open the port on your router (UPnP/NAT-PMP/PCP) and offers diagnostics including an external port check. Only public internet destinations are reachable through the proxy; your home network stays protected.</description>
+    <disclaimer lang="en_GB">You are responsible for securing the proxy. Use a strong password and prefer the TLS listener.</disclaimer>
+    <platform>all</platform>
+    <license>MIT</license>
+    <source>https://github.com/tom-lei/service.ddnsproxy_t</source>
+    <news>v2026.11.28.1 - document destination allow-list syntax, built-in blocks and invalid entries in the included README; no proxy behavior changes
+v2026.11.28 - clearer Diagnostics summary, consistent internet-check consent and smoother settings navigation; DDNS host 2 appears when host 1 is enabled
+v2026.11.27.2 - proxy password entered unmasked in settings and shown in Diagnostics
+v2026.11.27.1 - client setup and internet checks use router-assigned external ports; bandwidth statistics accessible under Tools; clarified external-service disclosure and unsupported Kodi HTTPS proxy type
+v2026.11.27 - home address from the router (NAT-PMP/UPnP); DDNS never publishes Kodi's network proxy address; LibreELEC PCRE2 support; automatic device/router/internet diagnostics; optional shared TCP port; per-client bandwidth statistics; HTTPS certificate guidance and public certificate export
+v2026.11.26 - initial version</news>
+    <assets>
+      <icon>resources/icon.png</icon>
+      <fanart>resources/fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon><addon id="service.ddnsproxy_t" name="DDNS Proxyᵀ" version="2026.11.28.2" provider-name="tom-lei">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1" />
+  </requires>
+  <extension point="xbmc.service" library="service.py" />
+  <extension point="xbmc.python.script" library="default.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Authenticated web proxy with dynamic DNS, run by Kodi</summary>
+    <description lang="en_GB">DDNS Proxyᵀ turns your Kodi device into a small, password-protected forward proxy (HTTP/HTTPS, optional SOCKS5 and TLS) that is reachable from the internet through a dynamic DNS hostname. It downloads and verifies the 3proxy engine, keeps your DDNS records (No-IP, DuckDNS, Dynu, deSEC, Cloudflare, FreeDNS, any dyndns2 service) up to date, can open the port on your router (UPnP/NAT-PMP/PCP) and offers diagnostics including an external port check. Only public internet destinations are reachable through the proxy; your home network stays protected.</description>
+    <disclaimer lang="en_GB">You are responsible for securing the proxy. Use a strong password and prefer the TLS listener.</disclaimer>
+    <platform>all</platform>
+    <license>MIT</license>
+    <source>https://github.com/tom-lei/service.ddnsproxy_t</source>
+    <news>v2026.11.28.2 - clarify TLS setup, password storage, DDNS tests and external port checks in the README; no proxy behavior changes
+v2026.11.28.1 - document destination allow-list syntax, built-in blocks and invalid entries in the included README; no proxy behavior changes
+v2026.11.28 - clearer Diagnostics summary, consistent internet-check consent and smoother settings navigation; DDNS host 2 appears when host 1 is enabled
+v2026.11.27.2 - proxy password entered unmasked in settings and shown in Diagnostics
+v2026.11.27.1 - client setup and internet checks use router-assigned external ports; bandwidth statistics accessible under Tools; clarified external-service disclosure and unsupported Kodi HTTPS proxy type
+v2026.11.27 - home address from the router (NAT-PMP/UPnP); DDNS never publishes Kodi's network proxy address; LibreELEC PCRE2 support; automatic device/router/internet diagnostics; optional shared TCP port; per-client bandwidth statistics; HTTPS certificate guidance and public certificate export
+v2026.11.26 - initial version</news>
+    <assets>
+      <icon>resources/icon.png</icon>
+      <fanart>resources/fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon><addon id="service.ddnsproxy_t" name="DDNS Proxyᵀ" version="2026.11.28.3" provider-name="tom-lei">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1" />
+  </requires>
+  <extension point="xbmc.service" library="service.py" />
+  <extension point="xbmc.python.script" library="default.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Authenticated web proxy with dynamic DNS, run by Kodi</summary>
+    <description lang="en_GB">DDNS Proxyᵀ turns your Kodi device into a small, password-protected forward proxy (HTTP/HTTPS, optional SOCKS5 and TLS) that is reachable from the internet through a dynamic DNS hostname. It downloads and verifies the 3proxy engine, keeps your DDNS records (No-IP, DuckDNS, Dynu, deSEC, Cloudflare, FreeDNS, any dyndns2 service) up to date, can open the port on your router (UPnP/NAT-PMP/PCP) and offers diagnostics including an external port check. Only public internet destinations are reachable through the proxy; your home network stays protected.</description>
+    <disclaimer lang="en_GB">You are responsible for securing the proxy. Use a strong password and prefer the TLS listener.</disclaimer>
+    <platform>all</platform>
+    <license>MIT</license>
+    <source>https://github.com/tom-lei/service.ddnsproxy_t</source>
+    <news>v2026.11.28.3 - proxy passwords may use any characters except line breaks (only the 3proxy length limit remains); notification when the proxy cannot start; Diagnostics tests NAT loopback separately from internet reachability
+v2026.11.28.2 - clarify TLS setup, password storage, DDNS tests and external port checks in the README; no proxy behavior changes
+v2026.11.28.1 - document destination allow-list syntax, built-in blocks and invalid entries in the included README; no proxy behavior changes
+v2026.11.28 - clearer Diagnostics summary, consistent internet-check consent and smoother settings navigation; DDNS host 2 appears when host 1 is enabled
+v2026.11.27.2 - proxy password entered unmasked in settings and shown in Diagnostics
+v2026.11.27.1 - client setup and internet checks use router-assigned external ports; bandwidth statistics accessible under Tools; clarified external-service disclosure and unsupported Kodi HTTPS proxy type
+v2026.11.27 - home address from the router (NAT-PMP/UPnP); DDNS never publishes Kodi's network proxy address; LibreELEC PCRE2 support; automatic device/router/internet diagnostics; optional shared TCP port; per-client bandwidth statistics; HTTPS certificate guidance and public certificate export
+v2026.11.26 - initial version</news>
+    <assets>
+      <icon>resources/icon.png</icon>
+      <fanart>resources/fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon></addons>
